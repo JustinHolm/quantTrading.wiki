@@ -1,6 +1,6 @@
 - RSI/EWA Trend: A combination of a Relative Strength Indicator and the trade price vs the EWMA
 - Book Hunter: Looks at the inner level of the book for trade imbalances
-- MACD (Moving_Average_Convergence/Divergence): 
+- MACD (Moving_Average_Convergence/Divergence): Long term vs short term WA and a signal based on the WA of that
 - RSI (Relative Strength Indicator): counts the up and down movements in the market and return a number from 0 to 100 
 - MultiEX OB: Multi-Exchange Order book signal
 - Oscillator: 
