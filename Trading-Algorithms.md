@@ -4,4 +4,4 @@
 - RSI (Relative Strength Indicator): counts the up and down movements in the market and return a number from 0 to 100 
 - MultiEX OB: Multi-Exchange Order book signal
 - Oscillator: Looks back over 2 time horizons and creates to signals based on the current prices vs the highest high and the lowest low.  The difference between these two signals is used for trading.
-- [Extrapolate and Snipe](https://github.com/JustinHolm/quantTrading/wiki/Extrapolation-Sniper)
+- [Extrapolate and Snipe](https://github.com/JustinHolm/quantTrading/wiki/Extrapolation-Sniper): Uses regressions between token to verify linear relationships and then extrapolates using the regression co-efficient when the less liquid asset isn't trading.
