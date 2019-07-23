@@ -1,7 +1,7 @@
 - RSI/EWA Trend: A combination of a Relative Strength Indicator and the trade price vs the EWMA
 - Book Hunter: Looks at the inner level of the book for trade imbalances
 - MACD (Moving_Average_Convergence/Divergence): Long term vs short term WA and a signal based on the EWA of the signal. [Link to code](https://github.com/JustinHolm/quantTrading/blob/master/BackEnd/mac.py) 
-- RSI (Relative Strength Indicator): counts the up and down movements in the market and return a number from 0 to 100 
-- MultiEX OB: Multi-Exchange Order book signal
+- RSI (Relative Strength Indicator): counts the up and down movements in the market and return a number from 0 to 100.  This number is then turned into a signal ranging between -0.5% and 0.5%
+- MultiEX OB: Multi-Exchange Order book signal. Loads the order book from multiple exchanges and combines them into one order book.  An exponential decay is applied so that only units close to the current market impact the signal.
 - Oscillator: Looks back over 2 time horizons and creates to signals based on the current prices vs the highest high and the lowest low.  The difference between these two signals is used for trading.
 - [Extrapolate and Snipe](https://github.com/JustinHolm/quantTrading/wiki/Extrapolation-Sniper): Uses regressions between token to verify linear relationships and then extrapolates using the regression co-efficient when the less liquid asset isn't trading. [Link to code](https://github.com/JustinHolm/quantTrading/blob/master/BackEnd/ext_DASH.py) 
